@@ -57,13 +57,16 @@ JWT_EXPIRES_IN=1h
 
 ## Deployment
 
-**Live API:** `ADD_DEPLOYED_URL`
+**Live API:** `https://eventhive-api-wine.vercel.app/`
 
 **GitHub:** `https://github.com/jihadhosenp-gif/eventhive-api`
 
 ## Interview Video
 
-`ADD_YOUR_VIDEO_LINK`
+`https://drive.google.com/file/d/1fcrXYpiSI1Oes0QGITVm_N8jzdTd_T-z/view?usp=sharing&t=20.311`
+
+
+`https://drive.google.com/file/d/11Dyuo_dPeCYaUCQD79btMDJyiBcenCRM/view?usp=sharing&t=28.536`
 
 ## Author
 
