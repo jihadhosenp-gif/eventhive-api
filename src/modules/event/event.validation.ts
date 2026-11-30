@@ -1,5 +1,7 @@
+
 import { z } from "zod";
 
+// Create Event Validation
 export const createEventSchema = z.object({
   title: z.string().trim().min(1, "Title is required"),
 
@@ -15,3 +17,13 @@ export const createEventSchema = z.object({
 
   price: z.number().finite().nonnegative(),
 });
+
+// Update Event Validation
+export const updateEventSchema = createEventSchema
+  .partial()
+  .refine(
+    (data) => Object.keys(data).length > 0,
+    {
+      message: "At least one field is required",
+    }
+  );
